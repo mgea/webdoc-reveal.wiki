@@ -10,7 +10,7 @@ Se pueden añadir elementos multimedia justo al inicio de cada Slide:
 ```html
 
 <section data-auto-animate data-background-audio="assets/synth-swell.mp3" 
-        data-background-audio-loop="false">
+         data-background-audio-loop="false">
    </section>
 ```
 
@@ -21,7 +21,7 @@ Reproducción automatica:
 ```html
 
    <section data-background-video="https://www.w3schools.com/html/mov_bbb.mp4" 
-              data-background-video-loop data-background-video-muted>
+            data-background-video-loop data-background-video-muted>
 
 ```
 
