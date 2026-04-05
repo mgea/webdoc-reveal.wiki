@@ -16,9 +16,24 @@ Las Slides (diapositivas) organizan el contenido de modo similar a una presentac
 Se puede cambiar el modo de navegación estándar con la opción `navigationMode`, eligiendo entre las siguientes opciones 
 * `default` 
 * `lineal` sólo slides en horizontal (sin flechas para arriba/abajo)
-* `grid`   Navegación en modo de rejilla con movimiento libre 
+* `grid`   Navegación con movimiento libre entre filas y columnas con flechas. 
 
-[[Navegación]]
+
+
+ 
+
+```
+Reveal.initialize({
+  // Changes the behavior of our navigation directions.
+  // Options: 
+  //     "default" 
+  //     "linear"
+  //     "grid"
+
+  navigationMode: 'default',
+
+});
+```
 
 
 
