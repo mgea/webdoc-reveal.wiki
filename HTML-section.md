@@ -14,7 +14,7 @@ Se pueden añadir elementos multimedia justo al inicio de cada Slide:
    </section>
 ```
 
-**Video background **
+**Video background**
 
 Reproducción automatica: 
 
