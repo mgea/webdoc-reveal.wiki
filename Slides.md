@@ -6,6 +6,7 @@ Las Slides (diapositivas) organizan el contenido de modo similar a una presentac
 
 ![Slides](https://static.slid.es/support/reveal.js-vertical-slides.gif)
 
+Cada Slide es una [[section]] en HTML 
 
 
 
@@ -34,6 +35,8 @@ Reveal.initialize({
 
 });
 ```
+
+
 
 
 
