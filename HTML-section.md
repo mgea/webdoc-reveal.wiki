@@ -5,7 +5,7 @@ Se pueden añadir elementos multimedia justo al inicio de cada Slide:
 
 ## Configuración 
 
-**Sonido de fondo **
+**Sonido de fondo**
 
 ```html
 
