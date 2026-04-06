@@ -10,7 +10,7 @@ Ejemplo: Mœbius: El Genio del Arte Secuencial | Explorando el Legado Artístico
 * Background en Slides con `iframe`
 
 
-```
+```html
 <section data-background-iframe= "https://www.youtube.com/embed/oMJ9WRj0XiQ?start=90&end=130&autoplay=1&mute=0" 
          data-background-interactive>
   <h2>Tu Título sobre el Video</h2>
@@ -33,7 +33,17 @@ EN la URL del video (embed) se incluyen con parámetros (separados por ?) los si
 
 ```
 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/jNas99oEXBU?si=6XdLtkfDS2VeKTbp" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<section >
+   
+     <iframe 
+    
+    data-src="https://www.youtube.com/embed/oMJ9WRj0XiQ?start=90&end=130&autoplay=1&mute=0" 
+    frameborder="0" 
+    allow="autoplay; encrypted-media; fullscreen" 
+    allowfullscreen>
+  </iframe>
+
+</section>
 ```
 
 
