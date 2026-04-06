@@ -35,3 +35,28 @@ EN la URL del video (embed) se incluyen con parámetros (separados por ?) los si
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/jNas99oEXBU?si=6XdLtkfDS2VeKTbp" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 ```
+
+
+
+## Video CDN
+
+Los vídeos CDN son aquellos que están alojados en algún servidor web y se pueden utilizar, como por ejemplo en Pixabay (https://pixabay.com/es/videos/) 
+
+* video de fondo de Slide 
+
+
+```html
+<section data-background-video="https://cdn.pixabay.com/video/2024/06/07/215697_large.mp4" 
+            data-background-video-loop data-background-video-muted>
+```
+Usar elemento: `data-background-video` 
+Atributos: 
+* `data-background-video-loop`
+* `data-background-video-muted`
+
+
+
+
+
+
+
