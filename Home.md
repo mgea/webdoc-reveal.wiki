@@ -62,7 +62,9 @@ Características:
 
 
 Nivel 1 (Horizontal): Grandes temas o arcos cronológicos.
+
 Nivel 2 (Vertical): Contenido extra, entrevistas extendidas o documentos de archivo.
+
 
 
 
