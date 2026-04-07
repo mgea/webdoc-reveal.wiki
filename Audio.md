@@ -31,7 +31,18 @@ function toggleAudio() {
 ```
 
 
+También se puede añadir etiqueta `autoplay` para que comience automáticamente. En los navegadores hay una política que antes hay que realizar una acción de usuario (pulsar) antes de reproducir automáticamente la primera vez. 
 
+
+```html
+<section> Slides 0 
+        <audio id="audio" 
+             src="https://cdn.pixabay.com/download/audio/2025/11/04/audio_f12d1bd523.mp3" 
+             autoplay>
+        </audio>
+</section>
+
+```
 
 ## Otras alternativas: plugin
 
