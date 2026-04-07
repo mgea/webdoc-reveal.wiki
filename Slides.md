@@ -64,7 +64,7 @@ Usa etiqueta `data-background`
 Usa etiqueta opcionales `data-background-video-loop` y `data-background-video-muted`
 
 
-### iframe Backgrounds
+### data-background-iframe
 
 Se inserta un contenido como iframe que se ajusta al fondo. Un ejemplo podría ser un video de Youtube. 
 
