@@ -53,7 +53,7 @@ Usa etiqueta `data-background`
 <section> 
 ```
 
-### videos: data-background-video
+### data-background-video
 
 ```html
 <section data-background-video="https://cdn.pixabay.com/video/2024/06/07/215697_large.mp4" 
